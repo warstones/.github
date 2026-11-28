@@ -1,11 +1,18 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/warstones/.github/main/assets/logo.png" width="320" alt="Two dwarf programmers holding a stone carved with a code symbol">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/warstones-logo-dark.png">
+    <img src="../assets/warstones-logo-light.png" alt="Warstones Labs" width="560">
+  </picture>
 </p>
 
-# Warstones Labs
+---
+
+<p align="center">
+  <img src="../assets/warstones-makers.png" alt="The Warstones dwarf makers holding a stone carved with a code symbol" width="340">
+</p>
+
+<p align="center"><em>“Useful software. Dwarven ingenuity.”</em></p>
 
 This organisation brings together software made by the Warstones Labs team.
-
-Useful tools, thoughtful interfaces, and a little dwarven ingenuity.
 
 Explore each project's README and licence for documentation, contribution guidelines, and terms of use.
